@@ -26,7 +26,7 @@ When I'm not working with data, I enjoy I enjoy video game, hiking, personal res
 - *📊 CUSTOMER SHOPPING DATA ANALYSIS REPORT:** This project presents an analysis of customer shopping behavior based on transactional data. The objective is to clean, analyze, and visualize the dataset to uncover meaningful insights that can support business decision-making. The analysis focuses on identifying sales trends, customer preferences, and factors influencing revenue generation.
 
   
-- **Project B:**Creating an interactive marketing dashboard in Power BI.
+- **Marketing Campaign Performance & ROI Analysis:**Creating an interactive marketing dashboard in Power BI.
 - **Content Creation:** Developing Microsoft Excel tutorials on  data cleaning and visualization for my YouTube channel, Facebook and other socials.
 
 ## 🌱 Currently Learning 
